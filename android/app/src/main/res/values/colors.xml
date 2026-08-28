@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_dark">#000000</color>
+    <color name="primary">#009688</color>
+    <color name="underlineGray">#f3f3f3</color>
+</resources>
